@@ -104,6 +104,10 @@
   // Keep Chapter 01 active nav underline right on initial load
   setActiveChapter(0);
 
+  // Footer copyright year always current
+  const creditYearEl = document.getElementById('creditYear');
+  if (creditYearEl) creditYearEl.textContent = String(new Date().getFullYear());
+
   // Fullscreen Cinema Mode
   function toggleFullscreen() {
     if (!document.fullscreenElement) {

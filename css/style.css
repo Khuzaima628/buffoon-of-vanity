@@ -3740,6 +3740,101 @@ body.is-zen .zen-pill {
 }
 
 /* ==========================================================================
+   DEVELOPER CREDIT FOOTER
+   ========================================================================== */
+.site-credit {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  padding: 22px clamp(24px, 3vw, 48px);
+  background: #000103;
+  border-top: 1px solid rgba(239, 231, 216, 0.08);
+}
+
+.site-credit::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: min(420px, 60vw);
+  height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(207, 46, 42, 0.7), transparent);
+}
+
+.credit-meta,
+.credit-top {
+  font-family: var(--font-sans);
+  font-size: 8.5px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(154, 162, 166, 0.72);
+}
+
+.credit-top {
+  justify-self: end;
+  transition: color 0.25s ease;
+}
+
+.credit-top:hover { color: var(--ivory); }
+
+.credit-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.credit-rule {
+  width: clamp(24px, 4vw, 56px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 177, 117, 0.55));
+}
+
+.credit-rule:last-child {
+  background: linear-gradient(90deg, rgba(212, 177, 117, 0.55), transparent);
+}
+
+.credit-star {
+  font-size: 10px;
+  color: var(--crimson-bright);
+  text-shadow: 0 0 10px rgba(207, 46, 42, 0.8);
+}
+
+.credit-label {
+  font-family: var(--font-sans);
+  font-size: 8.5px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(154, 162, 166, 0.85);
+}
+
+.credit-name {
+  position: relative;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ivory);
+}
+
+.credit-name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d4b175, transparent);
+  opacity: 0.6;
+}
+
+/* ==========================================================================
    RESPONSIVE
    ========================================================================== */
 @media (max-width: 1220px) {
@@ -3802,6 +3897,22 @@ body.is-zen .zen-pill {
   .model-hud-right { top: auto; bottom: 86px; transform: none; }
   .cam-controls { flex-direction: row; }
   .orbit-hint { display: none; }
+  .site-credit {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 12px;
+    padding: 22px 20px 26px;
+  }
+  .credit-line {
+    order: -1;
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+    gap: 6px 10px;
+    text-align: center;
+  }
+  .credit-rule { display: none; }
+  .credit-top { justify-self: center; }
 }
 
 @media (max-width: 540px) {

@@ -75,7 +75,7 @@
     }
 
     // Hide custom poster reticle cleanly while interacting with Chapters 02-09
-    ['curtainReveal', 'filmShowcase', 'beneathMask', 'nihilismPlate', 'epilogue', 'deceptionStage', 'cursedMirror', 'modelStudio'].forEach((id) => {
+    ['curtainReveal', 'filmShowcase', 'beneathMask', 'nihilismPlate', 'epilogue', 'deceptionStage', 'cursedMirror', 'modelStudio', 'siteCredit'].forEach((id) => {
       const el = document.getElementById(id);
       if (!el) return;
       el.addEventListener('pointerenter', () => { cursorReticle.style.opacity = '0'; });
