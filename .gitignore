@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Vercel CLI local link
+.vercel/
+
+# Env files (none today; keep it that way)
+.env
+.env.*
+
+# Assets not referenced by the site (kept locally, not published)
+assets/From Klickpin.com-*.mp4
+assets/Gemini_Generated_Image.png
+assets/castle-hero.jpeg
+assets/castle-sketch-aligned.jpg
+assets/castle-sketch.png
+assets/buffoon-of-vanity-reference.jpg
